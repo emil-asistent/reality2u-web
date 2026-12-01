@@ -1,72 +1,5 @@
 [
  {
-  "id": 5630,
-  "title": "Pronájem bytu 2+kk Vondrákova, Brno - Bystrc",
-  "address": "Jihomoravský kraj, Brno-město, Brno, Brno-Bystrc, Bystrc, Vondrákova 653/42, 63500",
-  "price": "16 000 Kč / měsíc",
-  "trans": "Pronájem",
-  "label": "Byt",
-  "short": "Brno",
-  "disp": "2+kk",
-  "plocha": null,
-  "pozemek": null,
-  "avail": "Ihned",
-  "imgs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDgKF2QUqId5xZw/c16f.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDPHZ1SmHId5xbe/5b3c.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CBUdfeluId5xcr/0cfe.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sbd5MId5xeA/7018.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCDO2HqumId5xfX/d3f7.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCYqEhB68wId5xg0/dd8c.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BEqULlg3Id5xiS/9cb7.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCswbMZAUId5xjq/5a52.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBSIouBGJTId5xlC/8b60.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOyprR1Id5xmg/2d07.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BdE7tiw0Id5xn3/5d43.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CJY3HrN1Id5xpU/10c6.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80"
-  ],
-  "gps": [
-   "49.222197960941",
-   "16.526909124118"
-  ],
-  "agent": [
-   "Honza Čermák",
-   "733 411 446",
-   "reality@cermakhonza.cz"
-  ],
-  "status": "volne",
-  "imgs_mybrik": [
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_2.1795693972.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_3.1795693980.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_1.1795693980.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_4.1795693986.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_5.1795693986.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_6.1795693991.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_7.1795693991.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_9.1795693998.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_8.1795693998.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_10.1795694002.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_11.1795694004.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_12.1795694007.jpg"
-  ],
-  "thumbs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDgKF2QUqId5xZw/c16f.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDPHZ1SmHId5xbe/5b3c.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CBUdfeluId5xcr/0cfe.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sbd5MId5xeA/7018.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCDO2HqumId5xfX/d3f7.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCYqEhB68wId5xg0/dd8c.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BEqULlg3Id5xiS/9cb7.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCswbMZAUId5xjq/5a52.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBSIouBGJTId5xlC/8b60.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOyprR1Id5xmg/2d07.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BdE7tiw0Id5xn3/5d43.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CJY3HrN1Id5xpU/10c6.jpeg?fl=res,800,800,1|shr,,20|webp,60"
-  ],
-  "sreality": 1444569164,
-  "paras_n": 6
- },
- {
   "id": 5609,
   "title": "Prodej nízkoenergetického bytu 3+kk Pohořelice - Smolín",
   "address": "Jihomoravský kraj, Brno-venkov, Pohořelice",
@@ -1126,6 +1059,59 @@
   "paras_n": 1
  },
  {
+  "id": 5630,
+  "title": "Pronájem bytu 2+kk Vondrákova, Brno - Bystrc",
+  "address": "Jihomoravský kraj, Brno-město, Brno, Brno-Bystrc, Bystrc, Vondrákova 653/42, 63500",
+  "price": "16 000 Kč / měsíc",
+  "trans": "Pronájem",
+  "label": "Byt",
+  "short": "Brno",
+  "disp": "2+kk",
+  "plocha": null,
+  "pozemek": null,
+  "avail": "Ihned",
+  "imgs": [
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_2.1795693972.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_3.1795693980.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_1.1795693980.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_4.1795693986.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_5.1795693986.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_6.1795693991.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_7.1795693991.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_9.1795693998.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_8.1795693998.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_10.1795694002.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_11.1795694004.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_12.1795694007.jpg"
+  ],
+  "gps": [
+   "49.222197960941",
+   "16.526909124118"
+  ],
+  "agent": [
+   "Honza Čermák",
+   "733 411 446",
+   "reality@cermakhonza.cz"
+  ],
+  "status": "prodano",
+  "imgs_mybrik": [
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_2.1795693972.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_3.1795693980.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_1.1795693980.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_4.1795693986.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_5.1795693986.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_6.1795693991.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_7.1795693991.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_9.1795693998.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_8.1795693998.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_10.1795694002.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_11.1795694004.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/5630/1182x591_12.1795694007.jpg"
+  ],
+  "sreality": 1444569164,
+  "paras_n": 6
+ },
+ {
   "id": 5570,
   "title": "Pronájem bytu 2+kk Dornych, Brno",
   "address": "Jihomoravský kraj, Brno-město, Brno, Brno-jih, Komárov, Dornych 49/120, 61700",
@@ -1391,49 +1377,5 @@
   ],
   "status": "prodano",
   "paras_n": 8
- },
- {
-  "id": 5403,
-  "title": "Prodej nízkoenergetického bytu 3+kk Pohořelice - Smolín",
-  "address": "Jihomoravský kraj, Brno-venkov, Pohořelice, 691 23",
-  "price": "6 990 000 Kč",
-  "trans": "Prodej",
-  "label": "Byt",
-  "short": "Pohořelice",
-  "disp": "3+kk",
-  "plocha": "83 m²",
-  "pozemek": null,
-  "avail": null,
-  "imgs": [
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_2.1790164464.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_3.1790164471.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_4.1790164479.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_5.1790164480.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_6.1790164489.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_7.1790164489.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_8.1790164496.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_9.1790164498.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_10.1790164505.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_11.1790164508.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_12.1790164514.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_13.1790164515.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_15.1790164525.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_14.1790164528.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_16.1790164536.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_17.1790164538.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_18.1790164546.jpg",
-   "https://inzeraty.reality2u.cz/cache/offers/5403/1182x591_3d-smoli-n.1790256539.png"
-  ],
-  "gps": [
-   "49.0076402",
-   "16.5398321"
-  ],
-  "agent": [
-   "Honza Čermák",
-   "733 411 446",
-   "reality@cermakhonza.cz"
-  ],
-  "status": "prodano",
-  "paras_n": 7
  }
 ]
