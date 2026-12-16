@@ -466,18 +466,18 @@
   "pozemek": null,
   "avail": null,
   "imgs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3RI9c7SIYAAI1/71f5.png?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkBQkMFPFDwIYAAKm/d4c6.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3whECGBIIYAAVf/0fb8.png?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCfcGaEr3IYAAZP/c2ee.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCJCefHYyvIYAAix/ff9c.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDrSmqBIvkIYAApO/afbb.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TB49GnBhJwIYAAun/03ed.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCfcGaENpIYAA3r/a2e6.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDyA6jH2TIYABLF/d54a.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkbxLFQPwIYABPd/226a.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TCl5yxBBfZIYABXH/a8d5.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDrngKDXr6IYABgm/ae77.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80"
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_001a-kopie.1785845815.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_001-2-.1785845824.png",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_001.1785845824.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_001.1785845828.png",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0003.1785845881.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0002.1785845887.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0004.1785845890.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0013.1785845893.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0014.1785845898.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0017.1785845904.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0005.1785845908.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0015.1785845924.jpg"
   ],
   "gps": [
    "49.120944433011",
@@ -503,21 +503,6 @@
    "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0005.1785845908.jpg",
    "https://inzeraty.reality2u.cz/cache/offers/2305/1182x591_img-20260803-wa0015.1785845924.jpg"
   ],
-  "thumbs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3RI9c7SIYAAI1/71f5.png?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkBQkMFPFDwIYAAKm/d4c6.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3whECGBIIYAAVf/0fb8.png?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCfcGaEr3IYAAZP/c2ee.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCJCefHYyvIYAAix/ff9c.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDrSmqBIvkIYAApO/afbb.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TB49GnBhJwIYAAun/03ed.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCfcGaENpIYAA3r/a2e6.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDyA6jH2TIYABLF/d54a.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkbxLFQPwIYABPd/226a.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TCl5yxBBfZIYABXH/a8d5.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDrngKDXr6IYABgm/ae77.jpeg?fl=res,800,800,1|shr,,20|webp,60"
-  ],
-  "sreality": 2224148556,
   "paras_n": 1
  },
  {
@@ -533,15 +518,15 @@
   "pozemek": null,
   "avail": "Ihned",
   "imgs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaF4lCIVwH2G/5775.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCJCefGLg6IVwH33/f12a.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCJCefGMbXIVwH5l/1880.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3RI9FuUWIVwH78/1813.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBcInfF70lIVwIBT/4386.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBVyhhCKBEIVwIDZ/d479.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBjrrQNf9IVwIE8/a115.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBVyhhCKBYIVwIGf/5aa3.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCM3uZQ3RIVwIH3/3ea7.jpeg?fl=res,1200,1200,1|shr,,20|jpg,80"
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165229.1778656116.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165214.1778656120.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165204.1778656125.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165331.1778656127.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165313.1778656132.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165400.1778656136.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165429.1778656140.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165336.1778656143.jpg",
+   "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165304.1778656147.jpg"
   ],
   "gps": [
    "48.939011254918",
@@ -564,18 +549,6 @@
    "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165336.1778656143.jpg",
    "https://inzeraty.reality2u.cz/cache/offers/2066/1182x591_20260430-165304.1778656147.jpg"
   ],
-  "thumbs": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaF4lCIVwH2G/5775.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCJCefGLg6IVwH33/f12a.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCJCefGMbXIVwH5l/1880.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3RI9FuUWIVwH78/1813.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBcInfF70lIVwIBT/4386.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBVyhhCKBEIVwIDZ/d479.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBjrrQNf9IVwIE8/a115.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TBVyhhCKBYIVwIGf/5aa3.jpeg?fl=res,800,800,1|shr,,20|webp,60",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCM3uZQ3RIVwIH3/3ea7.jpeg?fl=res,800,800,1|shr,,20|webp,60"
-  ],
-  "sreality": 2555351116,
   "paras_n": 1
  },
  {
